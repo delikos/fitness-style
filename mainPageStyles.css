@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+}
+#contener{
+    display: flex;
+}
+#banner{
+    display: flex;
+    width: 100%;
+    height: 8.5em;
+    background-color: rgba(0, 0, 0, 0.76);
+}
+#image-icon-main{
+    width: 7em;
+    height: 6.5em;
+    padding: 0.5em;
+    padding-top: 0.8em;
+    align-items: left; 
+}
+#banner-title{
+    color: white;
+    font-size: 3em;
+    padding-left: 0.36em;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+}
+#image-icon-menu{
+    width: 2em;
+    height: 2em;
+    margin-left: auto;
+    align-self: center;
+    margin-right: 2em;
+    padding: 0.3em;
+    background-color: transparent;
+    box-shadow: 0 0 0 4px rgba(0, 0, 0, 0);
+    border-radius: 10px;
+    transition: background-color 0.5s ease, box-shadow 0.5s ease;
+}
+#image-icon-menu:hover{
+    background-color: rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.4);
+}
+
+/* TODO:
+-rozwijane menu w bok w ktorym bedzie: ustawienia | konto
+-przewijanie z napisem takim jak w prawym dolnym rogu obrazka: idea2 na podstawie filmiku 1 w folderze "folder->projektStrony"
+-u gory taki shadow lekki jak sie przewinie(justgym) */
