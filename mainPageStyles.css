@@ -28,7 +28,8 @@ body{
     left: 1em;
     right: 1em;
     top: 1em;
-    width: auto;
+    width: 70%;
+    margin: auto;
     height: 8.5em;
     background-color: rgba(0, 0, 0, 0.76);
     border-radius: 15px;
@@ -112,7 +113,20 @@ body{
     pointer-events: auto;
     transform: translateX(-10px) translateY(-50%);
 }
- 
+#content{
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 11em;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    color: white;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    min-height: 500px;
+    font-family: "Montserrat", sans-serif;
+}
+
 /* TODO:
 -rozwijane menu w bok w ktorym bedzie: ustawienia | konto
 -przewijanie z napisem takim jak w prawym dolnym rogu obrazka: idea2 na podstawie filmiku 1 w folderze "folder->projektStrony"
