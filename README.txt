@@ -3,5 +3,5 @@ zdjecie "idea" wsm nieaktualna bo pomysl taki żeby w content było to co jest w
 przesylanie na github:
 1. git init
 2. git add .
-3. git commid -m "Wiadomość"
+3. git commit -m "Wiadomość"
 4. git push
